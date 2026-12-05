@@ -4716,5 +4716,33 @@
     "matched_rule": null,
     "note": "",
     "found": "2026-12-04"
+  },
+  {
+    "id": "6383959077c8",
+    "status": "pending",
+    "title": "Federal Judges Block Trump Administration Restrictions on International Students, Professors and Journalists - The Emancipator",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVVY0SGFBU3ZGT3VrT2VvVzR6a2pTVnJ3Y1ZOMjA4YWo5SW00ckhYTmRlSnBsQlZ2Y25NUW5zQTVVcXJSeS1oUm9sUUNQdlkxT1RMOC1HOHpaMXEtSzRtZFBXM19IMmNqRC1LWXJCSkV1TEJLZjEySWFTdS1OblRkNDVEQUVkZ3NBTVV3UXdJYlNEUEd6enhaT2dsSE9PSnQyWDNRMkpXWEdZNThsWUljN1c5SnJoS2wySjB0YnVLYUpQTU1qMHlvS3l5YjdySHpVTWVDZC1MN0dsRVZzbExGTUItMWc0QQ?oc=5",
+    "outlet": "The Emancipator",
+    "date": "Mon, 30 Nov 2026 21:12:56 GMT",
+    "suggested_label": "Matches official rule",
+    "label": "Matches official rule",
+    "official": "https://iso.mit.edu/wp-content/uploads/2026/08/2026_0824_SEVP_BroadcastMessage2608-02_CPT_Guidance.pdf",
+    "matched_rule": "(required (of|for) all students|integral part|elective|halts?|paus(e|es|ed|ing)|restrict|tighten|narrow|new federal (guidelines|rules|immigration rules)|guidelines|limit(s|ing)? internships|changes curricular|work authorization|eligibility criteria)",
+    "note": "",
+    "found": "2026-12-05"
+  },
+  {
+    "id": "3ea42ed8e6ce",
+    "status": "pending",
+    "title": "Immigration interesting to watch next year - Philstar.com",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObVVyZWxNQkh2WDdWcE9pWklwcDVhQzVxVFd3dG9FWEVRNVpmcTNBSGdnOGZFSlJEcDNubVNDVjEybnRWOTdldWpEYkNSX2JDTmdPUFBMMS1VLTdPU0c3c0M3NjFRU0dkR1hLUVhudWM0QlY1SGk2NzQ1NjBiaTZuX3NXMkpBejdHNVZsY0hQUkl0OG5wUkFBeFZPeXVqZWVNeDktR1Nma2tqNVdn0gGsAUFVX3lxTE5tVXJlbE1CSHZYN1ZwT2laSXBwNWFDNXFUV3d0b0VYRVE1WmZxM0FIZ2c4ZkVKUkRwM25tU0NWMTJudFY5N2V1akRiQ1JfYkNOZ09QUEwxLVUtN09TRzdzQzc2MVFTR2RHWEtRWG51YzRCVjVIaTY3NDU2MGJpNm5fc1cySkF6N0c1VmxjSFBSSXQ4bnBSQUF4Vk95dWplZU14OS1HU2Zra2o1V2c?oc=5",
+    "outlet": "Philstar.com",
+    "date": "Sat, 05 Dec 2026 16:00:00 GMT",
+    "suggested_label": "Not covered",
+    "label": "Not covered",
+    "official": "https://www.nafsa.org/regulatory-information/8cfr2142f",
+    "matched_rule": null,
+    "note": "",
+    "found": "2026-12-05"
   }
 ]
