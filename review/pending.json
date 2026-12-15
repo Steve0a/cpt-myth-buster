@@ -4971,5 +4971,47 @@
     "matched_rule": null,
     "note": "",
     "found": "2026-12-13"
+  },
+  {
+    "id": "09d775b4ef3f",
+    "status": "pending",
+    "title": "CPT Gets a Reprieve: Why Colleges and Universities Should Use It as an Opportunity to Reset",
+    "url": "https://www.jdsupra.com/legalnews/cpt-gets-a-reprieve-why-colleges-and-8134647/",
+    "outlet": "JD Supra",
+    "date": "Sun, 13 Dec 2026 16:00:00 GMT",
+    "suggested_label": "Matches official rule",
+    "label": "Matches official rule",
+    "official": "https://iso.mit.edu/wp-content/uploads/2026/08/2026_0824_SEVP_BroadcastMessage2608-02_CPT_Guidance.pdf",
+    "matched_rule": "(required (of|for) all students|integral part|elective|halts?|paus(e|es|ed|ing)|restrict|tighten|narrow|new federal (guidelines|rules|immigration rules)|guidelines|limit(s|ing)? internships|changes curricular|work authorization|eligibility criteria)",
+    "note": "",
+    "found": "2026-12-15"
+  },
+  {
+    "id": "1193b93233de",
+    "status": "pending",
+    "title": "Democratic victories redefine Pennsylvania politics in 2026 - The Daily Pennsylvanian",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDNWMk5SbGJPZzdfZkpCbUdMLTg2M0pCc1dGN2FOSHFOdDhldVI3cFI2UjU3SFRyQUh6RVdTU0QwSlMzbU5ob1d2eDJTWmZweGFscTUycUptTW5STElZNmJfX2p3Rmx4Um1FNko4WjRZeUp1RGRiSXVYVGhzZ1VxdlZiQ1Jqa1FETV9IN1hoZlhRMUdOR3dRRUdwVF9pNlY5bTRFRHh2UkE?oc=5",
+    "outlet": "The Daily Pennsylvanian",
+    "date": "Fri, 11 Dec 2026 08:00:00 GMT",
+    "suggested_label": "Not covered",
+    "label": "Not covered",
+    "official": "https://www.nafsa.org/regulatory-information/8cfr2142f",
+    "matched_rule": null,
+    "note": "",
+    "found": "2026-12-15"
+  },
+  {
+    "id": "7205669b9b82",
+    "status": "pending",
+    "title": "ASU President Crow discusses enrollment drops, tuition increases, Trump administration - The State Press",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdUdzSTVyT3g0RDhidFBmVlpLcmNndk1IZkxmdW9vMGlETzJrVzJzc0JCWV9uX1JLZ2ZpWU9hT1JxNVRlQk8xNi1OUTdTOHNrX1VUMEpoZkpIX1c3MVZydl9NbU5PQTAxdkVWQkNEdERkT04tbzM2UEdZTTBLc3dhaEpn?oc=5",
+    "outlet": "The State Press",
+    "date": "Fri, 04 Dec 2026 04:46:00 GMT",
+    "suggested_label": "Not covered",
+    "label": "Not covered",
+    "official": "https://www.nafsa.org/regulatory-information/8cfr2142f",
+    "matched_rule": null,
+    "note": "",
+    "found": "2026-12-15"
   }
 ]
