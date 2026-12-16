@@ -5013,5 +5013,33 @@
     "matched_rule": null,
     "note": "",
     "found": "2026-12-15"
+  },
+  {
+    "id": "1eccd9c57d5e",
+    "status": "pending",
+    "title": "Brown reinstates CPT eligibility for certain credit-bearing elective programs",
+    "url": "https://www.browndailyherald.com/article/brown-reinstates-cpt-eligibility-for-certain-credit-bearing-elective-programs-20261216",
+    "outlet": "The Brown Daily Herald",
+    "date": "Tue, 15 Dec 2026 18:52:00 GMT",
+    "suggested_label": "Matches official rule",
+    "label": "Matches official rule",
+    "official": "https://iso.mit.edu/wp-content/uploads/2026/08/2026_0824_SEVP_BroadcastMessage2608-02_CPT_Guidance.pdf",
+    "matched_rule": "(required (of|for) all students|integral part|elective|halts?|paus(e|es|ed|ing)|restrict|tighten|narrow|new federal (guidelines|rules|immigration rules)|guidelines|limit(s|ing)? internships|changes curricular|work authorization|eligibility criteria)",
+    "note": "",
+    "found": "2026-12-16"
+  },
+  {
+    "id": "b5c424d0d5bd",
+    "status": "pending",
+    "title": "Princeton won\u2019t resume CPT approvals for international undergraduates, diverging from peers - The Daily Princetonian",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeDdsOXRVNUFkc2tmU09ZeTJsekFwZ2YzSjl0X0o5QVRRUWhOdGJvblBvd1dtT1NudFZTV0kwM2hGZ0l1ODJ5N0hRNEV1VGJTZnRmTG4xSF9rUDExaHFoSnN6TnRzbi1OWXdBdVhDdkNqTzk1X2lNU2dEUUJqMFZ2OHotQ09xWU0ySzZhUFhNSmR6RUxab3ZYWnhtbkRwQTZtNjVNbjhzZnBTcm8tV3JLWi1ObHQzWDVhTnp5SGhiNTdiVGFMOUZ2eEFfSTI5UU5Tcmhz?oc=5",
+    "outlet": "The Daily Princetonian",
+    "date": "Tue, 15 Dec 2026 16:29:00 GMT",
+    "suggested_label": "Not covered",
+    "label": "Not covered",
+    "official": "https://www.nafsa.org/regulatory-information/8cfr2142f",
+    "matched_rule": null,
+    "note": "",
+    "found": "2026-12-16"
   }
 ]
