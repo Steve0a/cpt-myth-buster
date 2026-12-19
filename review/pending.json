@@ -5125,5 +5125,47 @@
     "matched_rule": null,
     "note": "",
     "found": "2026-12-18"
+  },
+  {
+    "id": "3427adc58461",
+    "status": "pending",
+    "title": "GWSB pauses admissions to seven graduate programs effective fall 2027 - The GW Hatchet",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY0VEZG01QXMxUUlMcldtZjFwNW9wdkVZZzh0VVY1Z3lIQjg3dkxLUVlaRXhZVDJzaU1PdGQxNU9OYnJfS1N3aTliVEVBLUE2cGRVWnJNcnNlYS1xY0lqU1I4eElLbV80WVNLaVB0TGtBV1NiTGVhN0oyQjFTSl9qVFkzX1VjOFFqYTN0bjd2ckh3YzZUczRLRHI2eXBRWDl5Xy1ReWp3?oc=5",
+    "outlet": "The GW Hatchet",
+    "date": "Sun, 06 Dec 2026 08:00:00 GMT",
+    "suggested_label": "Matches official rule",
+    "label": "Matches official rule",
+    "official": "https://iso.mit.edu/wp-content/uploads/2026/08/2026_0824_SEVP_BroadcastMessage2608-02_CPT_Guidance.pdf",
+    "matched_rule": "(required (of|for) all students|integral part|elective|halts?|paus(e|es|ed|ing)|restrict|tighten|narrow|new federal (guidelines|rules|immigration rules)|guidelines|limit(s|ing)? internships|changes curricular|work authorization|eligibility criteria)",
+    "note": "",
+    "found": "2026-12-19"
+  },
+  {
+    "id": "5dca94ac935a",
+    "status": "pending",
+    "title": "A federal appeals court on Friday dismissed the Trump administration\u2019s appeal of a federal order blocking a June 2025 proclamation that barred international students from entering the United States on Harvard-sponsored visas. The three-judge panel of the Fi - Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tSXBrdmQ4bWVpM0ZkM1JEUTVRdmxjOURLMTVXYnkwS2xTZ0Y0WnBwRkVYd25iaFN1OUJMVXZxU1l6MUZBVVlkWTFkVnZyckE3Y3c?oc=5",
+    "outlet": "Instagram",
+    "date": "Fri, 18 Dec 2026 22:33:06 GMT",
+    "suggested_label": "Not covered",
+    "label": "Not covered",
+    "official": "https://www.nafsa.org/regulatory-information/8cfr2142f",
+    "matched_rule": null,
+    "note": "",
+    "found": "2026-12-19"
+  },
+  {
+    "id": "1e3f9f3bf14a",
+    "status": "pending",
+    "title": "Paragon Policy Fellowship 2027: Remote Opportunity for U.S. Students and Graduates - aksfellowship.com",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TeVZIVjlQVWNhTk45a1drN2NyT0NxUkhROFgwMUVHNHVrdDdZWjFFSkJQTDRPNnUtWEhkY2dZeGNpdnhBb1JxNGtpR2dySmZCN0gzUEYzbnRmMXdOcmRsTnRJdHNWeDJf?oc=5",
+    "outlet": "aksfellowship.com",
+    "date": "Sun, 06 Dec 2026 00:00:58 GMT",
+    "suggested_label": "Not covered",
+    "label": "Not covered",
+    "official": "https://www.nafsa.org/regulatory-information/8cfr2142f",
+    "matched_rule": null,
+    "note": "",
+    "found": "2026-12-19"
   }
 ]
