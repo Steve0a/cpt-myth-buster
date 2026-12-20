@@ -5167,5 +5167,33 @@
     "matched_rule": null,
     "note": "",
     "found": "2026-12-19"
+  },
+  {
+    "id": "fdf9cce9c3b3",
+    "status": "pending",
+    "title": "Federal judge restores elective CPT approvals, NU continues authorizations - The Huntington News",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTk4xaWtQcE55SjRFa25RWnpNQXl6YXdjQW5rZnh2MFVjZ19PMEhFdjh6Z1BuSklUZTBzcnI4TWEwR2dGNXhlcVZPUllkcHBacVE0Yjd4STI5T1lCdVd4dV9TbmtNT0hCTkROLXc5dmE2QUducWlBX0NTc0ZRZWNFM2MxZVJDWlZtUGJmMlpGWi1WV0k5YVNtTkt2SC01YWRmNjZ2VW8tZFAtYWJrb0w0Y29kdnNTZ3c2SGZUOA?oc=5",
+    "outlet": "The Huntington News",
+    "date": "Sun, 20 Dec 2026 00:39:23 GMT",
+    "suggested_label": "Matches official rule",
+    "label": "Matches official rule",
+    "official": "https://iso.mit.edu/wp-content/uploads/2026/08/2026_0824_SEVP_BroadcastMessage2608-02_CPT_Guidance.pdf",
+    "matched_rule": "(required (of|for) all students|integral part|elective|halts?|paus(e|es|ed|ing)|restrict|tighten|narrow|new federal (guidelines|rules|immigration rules)|guidelines|limit(s|ing)? internships|changes curricular|work authorization|eligibility criteria)",
+    "note": "",
+    "found": "2026-12-20"
+  },
+  {
+    "id": "00723ce3f642",
+    "status": "pending",
+    "title": "Trump Administration Suffers Another Setback in Harvard Foreign Student Ban! Federal Appeals Court Dismisses Appeal - VOCO News",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xdExiRS1TbUZzVkk1bWtWZFNzY3FMdXVhWVp4VFZ4alZ0a2Q1TjUtUXlERFVzMlgwd2Y3NDRSR09wczVmOGk0SnM4WF9lZm9GWE5PbGhfSV9SZTFWUEkteXhYek54akVVa3ZsNjJyWVI4U1RrNlEwaHNzdw?oc=5",
+    "outlet": "VOCO News",
+    "date": "Sat, 19 Dec 2026 08:33:00 GMT",
+    "suggested_label": "Not covered",
+    "label": "Not covered",
+    "official": "https://www.nafsa.org/regulatory-information/8cfr2142f",
+    "matched_rule": null,
+    "note": "",
+    "found": "2026-12-20"
   }
 ]
