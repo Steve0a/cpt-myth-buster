@@ -5420,5 +5420,47 @@
     "matched_rule": "(broadcast message|new (federal )?guidance|final rule|proposed rule|interim rule|federal register|sevp (issued|guidance))",
     "note": "",
     "found": "2026-12-27"
+  },
+  {
+    "id": "7a50d7ba7a90",
+    "status": "pending",
+    "title": "Policy Brief: The Trump Administration\u2019s High-Skilled Immigration Policies Hand Our Competitors a Head Start - AILA",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcXA2YkxXbm5ZaXA0OGI1LVJuOXNDTjNvZlBxX1ZZWERRclhwdHNORG03bFZnemYxWEhWRXNuNXFoNk5paWNWSkdZMENZdjN2QmRsQWVYTFhZNER1WHpqT1ZlZEFZZ3VDTmVnOFI3c2VOelQ0R2JycWRqcUpGTEZFb2FadGM3OHlpcFliNG5LOVk5VFNpR2d0WDFGYmRzZjNwR05tSWtva2NxVEcwaFdvZ3VmMW0zOW5lc2owYkg1NTM0dUVmRWhrMGN5YnRXcmhSS2lmUkRIS2xYNlhNbjFLZHZyd3NkM3VfekVwaERn?oc=5",
+    "outlet": "AILA",
+    "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "suggested_label": "Not covered",
+    "label": "Not covered",
+    "official": "https://www.nafsa.org/regulatory-information/8cfr2142f",
+    "matched_rule": null,
+    "note": "",
+    "found": "2026-12-28"
+  },
+  {
+    "id": "bdd86632b64d",
+    "status": "pending",
+    "title": "BEYOND THE BORDER: Your student visa was approved! Yayy! What\u2019s new on how to keep it - tribune242.com",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOOFJxRi1Pems5Zy1lN3VwMF80d1BDLUZKVnNhVjR1UWhuUlRsVGhqdVRJVTFiR3l6TEk2MjFoZjhoVjRzLXJKVko0WlB6c3BYWHRBU3JlTWJuMTlBNVQ0a0JmTHZlWHUtMWZvY3FOSlBIMXRmTnVGaHYtZ29vdEtsRnRPU25mSm9LSDdFeFF2RE5RdTM0X1QzRmxSN2wxTEtZQlZFUGlBZHFiRUdObXNrZ3BGd19HX0dVbjhKQzRsand0YlpBdHpsbVpGYzhWQmhtVFo3VHRYT1pJSk13bXh4VGRvUVdIUm5nX3ZpajBNQWxxZDY5RWRwbUdKbjlDRktTTnc?oc=5",
+    "outlet": "tribune242.com",
+    "date": "Sun, 27 Dec 2026 09:55:39 GMT",
+    "suggested_label": "Not covered",
+    "label": "Not covered",
+    "official": "https://www.nafsa.org/regulatory-information/8cfr2142f",
+    "matched_rule": null,
+    "note": "",
+    "found": "2026-12-28"
+  },
+  {
+    "id": "d93072d2b967",
+    "status": "pending",
+    "title": "CBP Publishes Interim Rule On Automation Of Form I-94 Arrival/Departure Record: Eliminates Paper Forms, Streamlines Admission Process - Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQd3FZNWx3ZTlYRlpxX00yVVhfbVVvQ1JWLUlqeFM1bEZZTXV1TGo1MnBrdHBQaWdmQ0UtVzQ1azgxQVRhOC0yOC0wTm1YWDd1UUtaeUZHdUJqZUU4Y1VXekdiaWdBTWpCeFVhdUNrampwTGZaTGJuYVNtS0VsREV2VDlQSW93VWdwbFVGOGRTUDVUWV9YWEl5UlhJajJFOE81OFU2eHM2QVZCdjFUWEE5UVhwcWctR0R0MVhvVGk0c05Ya2Q3NU1veUxYeUhkS1FOczZJakcxb09sRklQZWpJZXhUZWk1aXpPZGI0enNhdm9IMUJhSjQ5WnRsVHFTaDJEMUh5WWJDc2x0dmFSbmt4R2s2TmdfREx5NU1qd2ZISHU?oc=5",
+    "outlet": "Legal 500",
+    "date": "Mon, 21 Dec 2026 13:15:44 GMT",
+    "suggested_label": "New rule change",
+    "label": "New rule change",
+    "official": "https://iso.mit.edu/wp-content/uploads/2026/08/2026_0824_SEVP_BroadcastMessage2608-02_CPT_Guidance.pdf",
+    "matched_rule": "(broadcast message|new (federal )?guidance|final rule|proposed rule|interim rule|federal register|sevp (issued|guidance))",
+    "note": "",
+    "found": "2026-12-28"
   }
 ]
