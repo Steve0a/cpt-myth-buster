@@ -5462,5 +5462,34 @@
     "matched_rule": "(broadcast message|new (federal )?guidance|final rule|proposed rule|interim rule|federal register|sevp (issued|guidance))",
     "note": "",
     "found": "2026-12-28"
+  },
+  {
+    "id": "f3102e1d46a4",
+    "status": "pending",
+    "title": "9 Steps for CPT Authorization",
+    "url": "https://www.colorado.edu/isss/students/current-students/f-1-student-overview/curricular-practical-training-cpt/9-steps-cpt",
+    "outlet": "CU Boulder News &amp; Events",
+    "date": "Mon, 10 Feb 2025 11:34:00 GMT",
+    "suggested_label": "Not covered",
+    "label": "Not covered",
+    "official": "https://www.nafsa.org/regulatory-information/8cfr2142f",
+    "matched_rule": null,
+    "note": "",
+    "found": "2026-12-30",
+    "text": " 9 Steps for CPT Authorization | International Student and Scholar Services | University of Colorado Boulder Skip to main content Search Enter the terms you wish to search for. This site All of Colorado.edu Other ways to search: Events Calendar Campus Map Advising Services MyISSS Portal Departmental Services Immigration Alerts & FAQs 9 Steps for CPT Authorization 9 Steps for CPT Authorization Curricular Practical Training (CPT) is a benefit for international students in F-1 status that allows temporary training authorization for an \u201calternative work/study, internship, cooperative education, or any other type of required internship or practicum which is offered by sponsoring employers through cooperative agreements with the school.\u201d If you are interested in pursuing this type of employment authorization next semester or in a future term, please read through the steps of Curricular Practical Training (CPT) authorization below to learn how to obtain CPT authorization for your upcoming training, internship, or off-campus employment opportunity. CPT Authorization Steps STEP 1 Eligibility Requirements Are you currently a degree-seeking student in valid F-1 status? Have you completed a Fall and Spring semester of continuous full-time enrollment in active, non-immigrant status? Have you reviewed the CPT information on the ISSS website? STEP 2 Curricular Relevance Is the off-campus internship or training opportunity directly related to your current major field of study? STEP 3 Integral to Degree Can you enroll in an internship course for credit that can count towards your degree or does the University Catalog state that an internship is required for your degree program? STEP 4 Enrollment Requirements Are you enrolled full-time at CU Boulder (or an authorized equivalent) in the Fall or Spring semester? Are you enrolled in an internship course for credit that could count towards your degree (applicable for most CPT experiences)? Enrollment in the course must be concurrent with the training. STEP 5 On-Campus Presence Are you maintaining on-campus presence in the Fall and Spring semesters (and your final semester even if it is the summer)? STEP 6 Offer Letter Requirements Does your offer letter meet these requirements ? STEP 7 CPT Dates If your CPT authorization will be based on an internship course: Does your CPT start date begin after the previous semester ends and end before the first day of the next semester? If it is your final semester: CPT must end no later than the final date of enrollment. STEP 8 CPT Request E-Form Have you submitted a timely CPT Request in the MyISSS portal ? Requests should be submitted at least two weeks before your requested start date to allow time for your academic advisor/ GPA to sign the e- form and for ISSS to process the request. STEP 9 CPT Authorization Employment/training cannot begin until a new I-20 authorizing CPT is issued and it is within the CPT authorization period noted on that I-20. Contact ISSS with questions. New Students Current Students F-1 Student Status Overview F-1 Student Immigration Documents Financial Support Documentation Full-Time Enrollment Academic Reduced Course Load Medical Reduced Course Load Concurrent Enrollment Change of Program or Degree Leave of Absence Extension of F-1 Program of Study Transfer of Schools and F-1 Program of Study Reinstatement to F-1 Status Volunteering in F-1 Status On-Campus Employment Social Security Numbers Curricular Practical Training (CPT) 9 Steps for CPT Authorization Pre-Completion Optional Practical Training (OPT) Post-Completion Optional Practical Training (OPT) STEM Optional Practical Training (OPT) Extension Severe Economic Hardship J-1 Student Status Overview Information for all International Students Sponsored Student Services Change of Status (to F-1 status) Resources & Support "
+  },
+  {
+    "id": "02236ea6160f",
+    "status": "pending",
+    "title": "Curricular Practical Training (CPT) Reflection Report",
+    "url": "https://www.brandeis.edu/computer-science/cpt-report.html",
+    "outlet": "Brandeis University",
+    "date": "Fri, 21 Jun 2019 01:25:00 GMT",
+    "suggested_label": "Not covered",
+    "label": "Not covered",
+    "official": "https://www.nafsa.org/regulatory-information/8cfr2142f",
+    "matched_rule": null,
+    "note": "",
+    "found": "2026-12-30"
   }
 ]
